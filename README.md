@@ -4,5 +4,6 @@
 
 - hw1 - свертки, обучение сетей, adversarial robustness
 - hw2 - NER (вариант NLP)
+- hw3 - attention и transformer с нуля, классификация фраз голосового ассистента (вариант NLP)
 
 каждая домашка в своей ветке, сдача через PR в main

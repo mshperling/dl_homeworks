@@ -4,6 +4,6 @@
 
 - hw1 - свертки, обучение сетей, adversarial robustness
 - hw2 - NER (вариант NLP)
-- hw3 - attention и transformer с нуля, классификация фраз голосового ассистента (вариант NLP), бонус B3 (растворимость по SMILES)
+- hw3 - attention и transformer с нуля, ViT-Tiny на спутниковых снимках EuroSAT (CV) и классификация фраз голосового ассистента (NLP), бонус B3 (растворимость по SMILES)
 
 каждая домашка в своей ветке, сдача через PR в main
